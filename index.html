@@ -2,43 +2,23 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Elixer Art</title>
-<meta name="description" content="Online art portfolio with artwork, purchase and commission enquiries.">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600&family=Karla&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Elixer Art | Original Paintings by Shivam Kamble</title>
+<meta name="description" content="Elixer Art by Shivam Kamble: browse original paintings, buy artwork or request a custom commission.">
+<meta name="keywords" content="Elixer Art, Shivam Kamble, paintings, art portfolio, buy art, commission art, India">
+<meta name="author" content="Shivam Kamble">
+<meta property="og:title" content="Elixer Art | Shivam Kamble">
+<meta property="og:description" content="Original paintings and custom commissions.">
+<meta property="og:type" content="website">
 <link rel="stylesheet" href="style.css">
+
 </head>
 <body>
-<header>
-  <a class="logo" href="#">Elixer Art</a>
-  <nav><a href="#gallery">Gallery</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-</header>
-<main>
-  <section class="hero">
-    <h1>Original art, made by hand</h1>
-    <p>Browse the work, buy a piece or ask for one made for you.</p>
-    <a class="button" href="#contact">Ask about a commission</a>
-  </section>
-  <section id="gallery">
-    <h2>Gallery</h2>
-    <!-- Put your photos in the images folder, then change src, alt and the text -->
-    <div class="grid">
-      <figure><img src="images/art1.svg" alt="First artwork"><figcaption>Title one<br><small>Medium, size</small></figcaption></figure>
-      <figure><img src="images/art2.svg" alt="Second artwork"><figcaption>Title two<br><small>Medium, size</small></figcaption></figure>
-      <figure><img src="images/art3.svg" alt="Third artwork"><figcaption>Title three<br><small>Medium, size</small></figcaption></figure>
-    </div>
-  </section>
-  <section id="about">
-    <h2>About</h2>
-    <p>Write two or three sentences about yourself, what you make and what inspires you.</p>
-  </section>
-  <section id="contact">
-    <h2>Buy or commission</h2>
-    <p>Send the name of the piece you like, or describe what you want made.</p>
-    <!-- Replace with your email -->
-    <a class="button" href="mailto:your-email@example.com?subject=Elixer%20Art%20enquiry">Email me</a>
-  </section>
-</main>
-<footer>© Elixer Art</footer>
+<header><a class="logo" href="#home">Elixer Art</a><nav id="nav" aria-label="Main"></nav></header>
+<main id="app"></main>
+<footer>© 2026 Elixer Art. Owned by Shivam Kamble.</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
